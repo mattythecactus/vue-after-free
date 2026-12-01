@@ -1,5 +1,5 @@
 {
-  "name": "vue-after-free",
+  "name": "test",
   "module": "index.ts",
   "type": "module",
   "private": true,

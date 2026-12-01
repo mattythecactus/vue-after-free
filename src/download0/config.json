@@ -4,9 +4,9 @@
         "autopoop": false,
         "autoclose": false,
         "autoclose_delay": 3000,
-        "music": true,
+        "music": false,
         "jb_behavior": 0,
-        "theme": "default"
+        "theme": "dark"
     },
     "payloads": []
 }
